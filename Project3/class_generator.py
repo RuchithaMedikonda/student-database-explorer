@@ -1,10 +1,3 @@
-"""
-GRIET AI/ML - Day 3 - Student Database Explorer
-Data generator. Type this file, run it once, then never touch it again.
-Every student gets the SAME COLUMNS and DIFFERENT VALUES.
-Your roll number is the seed. Your file is yours.
-No internet. No account. No API key.
-"""
 import random
 import csv
 # ---------------------------------------------------------------
