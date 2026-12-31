@@ -3,7 +3,7 @@ import csv
 # ---------------------------------------------------------------
 # 1. YOUR SEED. Change this to YOUR roll number digits. Nothing else.
 # ---------------------------------------------------------------
-ROLL_SEED = 24001            # <-- CHANGE THIS to your roll number
+ROLL_SEED = 24001           
 N_STUDENTS = 40
 random.seed(ROLL_SEED)
 FIRST = ["Aarav", "Divya", "Rehan", "Sneha", "Karthik", "Meghana", "Vivek",
